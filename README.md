@@ -118,7 +118,7 @@ Customer AOV = DIVIDE([Revenue by Customer], [Customer Frequency])
 ## 📊 Dashboard Structure
 
 **1. Sales Overview — Executive Summary**
-- Revenue, Margin, Orders, AOV
+- Revenue, Margin, Costs, Total Orders
 - Geographic revenue distribution
 - Monthly trend curve 
 
@@ -135,6 +135,28 @@ Customer AOV = DIVIDE([Revenue by Customer], [Customer Frequency])
 **4. Product Insights — Portfolio Depth**
 - Category breakdown (88% Lubricants, 12% Additives)
 - SKU concentration analysis
+
+## 📸 Dashboard Preview
+
+**Sales Overview**
+![pag1](https://github.com/user-attachments/assets/ef4265e2-f3e0-49b6-93b0-be171d63be1a)
+
+**Growth & Performance**
+![pag2](https://github.com/user-attachments/assets/f6c7aa04-4dc3-4c4a-9872-c5484f60d768)
+
+**Customer Insights**
+![pag3](https://github.com/user-attachments/assets/6f7d8470-b871-48f1-a767-05ad573d8d12)
+
+**Product Insights**
+![pag4](https://github.com/user-attachments/assets/a4ffaf88-d54b-48cc-adad-44ba3e1fa7c0)
+
+**Sales Overview details**
+<img width="957" height="536" alt="pagdetails" src="https://github.com/user-attachments/assets/8e3b2f8c-8715-402e-9bed-151cb5b54292" />
+
+**Tooltip**
+
+<img width="791" height="519" alt="tooltip" src="https://github.com/user-attachments/assets/fce9c8f3-8784-422d-ad26-ac63d2e6e28b" />
+
 
 ## 🚀 Key Recommendations
 
@@ -156,4 +178,5 @@ Inspired by a dataset provided by Professor Bruce Fonseca (Comunidade de Anális
 
 ## 🔗 Interactive Dashboard
 
-👉 [Add your Power BI Service link here] 
+🔗 **[Open Interactive Report](https://app.powerbi.com/view?r=eyJrIjoiYTBjYjVmZTYtYjk3Yi00NjM4LTk2ZTktMGZiMzY3MWQ2Nzc5IiwidCI6ImJlMzIyOTBmLTRkNTgtNGY1Yy05ODY2LWJiZmQxNzMwZGU3OCIsImMiOjN9)**
+
